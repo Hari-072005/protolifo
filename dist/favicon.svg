@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#080B12" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#hhnGrad)" stroke-width="2" />
+  <path
+    d="M15 20V44M15 32H25M25 20V44M31 20V44M31 32H41M41 20V44M47 44V20L54 36V20"
+    stroke="url(#hhnText)"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <defs>
+    <linearGradient id="hhnGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0.7" />
+      <stop offset="0.5" stop-color="#3B82F6" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0.7" />
+    </linearGradient>
+    <linearGradient id="hhnText" x1="14" y1="20" x2="54" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC" />
+      <stop offset="1" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+</svg>
